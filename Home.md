@@ -1,1 +1,5 @@
-Welcome to the KnightInTheNight wiki!
+# Knight in the Night
+
+It's Halloween 🎃! Rohan dressed as knight was on his way to Trick and Treat :city_sunset:, when he knocked outside the door of a mansion :european_castle:. The door seemingly on it's own, opened up revealing a spooky interior of the mansion. Giving no thought to this since it is Halloween, Rohan entered the house to get some candies. But little did he know that this particular mansion was haunted :ghost:! Now you need to help Rohan make his way through the mansion, fighting his way past foes ⚔️. If he makes it past all the enemies, not only he does he get a large bag of candy, but since it is a magical night, he shall also get the superpowers of a Knight :sparkles:!
+
+![Screenshot_20201028_125128](https://user-images.githubusercontent.com/41234408/97404673-7a813980-191c-11eb-94e2-1e7a9aa9a784.png)

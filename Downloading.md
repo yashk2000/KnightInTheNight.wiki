@@ -1,6 +1,6 @@
 # Downloading :signal_strength: 
 
-You can download the game from our GitHub Actions artifacts. Head over to the [GitHub Actions](https://github.com/yashk2000/KnightInTheNight/actions) tab, click on the latest build and download the file for the OS you want. 
+You can download the game from our GitHub Actions artifacts. Head over to the [GitHub Actions](https://github.com/yashk2000/KnightInTheNight/actions?query=branch%3Amain) tab, click on the latest build and download the file for the OS you want. 
 
 Quick links(these links might be behind the latest build. For the latest build please follow the instructions mentioned above):
 

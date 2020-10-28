@@ -2,6 +2,8 @@
 
 You can download the game from our GitHub Actions artifacts. Head over to the [GitHub Actions](https://github.com/yashk2000/KnightInTheNight/actions?query=branch%3Amain) tab, click on the latest build and download the file for the OS you want. 
 
+You can download the latest stable release from [here](https://github.com/yashk2000/KnightInTheNight/releases).
+
 Quick links(these links might be behind the latest build. For the latest build please follow the instructions mentioned above):
 
 - [Windows 🗔](https://github.com/yashk2000/KnightInTheNight/suites/1412601371/artifacts/23602959)
